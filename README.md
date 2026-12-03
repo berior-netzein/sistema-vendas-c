@@ -1,6 +1,6 @@
 # Sistema de Gestão de Vendas e Estoque (C)
 
-Trabalho prático desenvolvido em linguagem C para a disciplina de programação (UTFPR - Campus Santa Helena), simulando um sistema de controle de produtos, vendas e faturamento.
+Trabalho prático desenvolvido em linguagem C para a disciplina de Algoritmos e Estrutura de Dados II (UTFPR - Campus Santa Helena), simulando um sistema de controle de produtos, vendas e faturamento.
 
 ## Funcionalidades
 
