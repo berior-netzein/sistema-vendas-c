@@ -26,3 +26,6 @@ Trabalho prático desenvolvido em linguagem C para a disciplina de Algoritmos e 
 ```bash
 gcc main.c vendas.c -o sistema_vendas
 ./sistema_vendas
+
+### Via CodeBlocks
+- Executar SistemaVendas.cbp
