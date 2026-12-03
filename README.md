@@ -22,10 +22,10 @@ Trabalho prático desenvolvido em linguagem C para a disciplina de Algoritmos e 
 
 ## Como Compilar e Executar
 
+### Via CodeBlocks
+- Executar SistemaVendas.cbp
+
 ### Via Terminal (GCC)
 ```bash
 gcc main.c vendas.c -o sistema_vendas
 ./sistema_vendas
-
-### Via CodeBlocks
-- Executar SistemaVendas.cbp
